@@ -1,0 +1,10 @@
+#pragma once
+
+// Vial definitions
+#define VIAL_KEYBOARD_UID {0x2D, 0xF4, 0x2E, 0xBA, 0xE3, 0xB7, 0xD7, 0x6F}
+#define VIAL_UNLOCK_COMBO_ROWS {0,0}
+#define VIAL_UNLOCK_COMBO_COLS {0,0}
+
+#define DYNAMIC_KEYMAP_LAYER_COUNT 8
+#define VIAL_TAP_DANCE_ENTRIES 32
+#define VIAL_COMBO_ENTRIES 32

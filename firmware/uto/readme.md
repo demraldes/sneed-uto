@@ -1,6 +1,6 @@
 # Sneed UTO
 
-![UTO Layout](https://keyboard-layout-creator.com/layout/cmvpejakf002dqw01gld344en)
+[UTO Layout](https://keyboard-layout-creator.com/layout/cmvpejakf002dqw01gld344en)
 
 A solder-only 10x4 unibody split keyboard with alpha stagger, ortho, uniform symmetrical stagger, and treadstone layout options.
 

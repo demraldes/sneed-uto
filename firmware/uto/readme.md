@@ -1,8 +1,8 @@
 # Sneed UTO
 
-![UTO Layout](https://i.imgur.com/)
+![UTO Layout](https://keyboard-layout-creator.com/layout/cmvpejakf002dqw01gld344en)
 
-A solder-only 10x4-ish unibody split keyboard with alpha stagger, ortho, uniform symmetrical stagger, and treadstone layout options.
+A solder-only 10x4 unibody split keyboard with alpha stagger, ortho, uniform symmetrical stagger, and treadstone layout options.
 
 Keyboard Maintainer: [demraldes](https://github.com/demraldes) AKA sneed on Discord
 

@@ -8,6 +8,8 @@ Board sales included hardware installed, and all PCB sales came with a S1 UDB an
 
 [PCB layout options (KLC)](https://keyboard-layout-creator.com/layout/cmvpejakf002dqw01gld344en)
 
+![uto-w](/images/uto-w.jpg)
+
 ## BOM
 
 | Part | Spec | Qty | Note |

@@ -25,13 +25,11 @@ Board sales included hardware installed, and all PCB sales came with a S1 UDB an
 ***Molex Pico EZ-Mate cables do not slide in and out of their connections like JST cables. They are pressed directly down into the connection, and removed by lifting or prying. See below for further instructions.***
 
 ### Threaded Inserts
-
 Threaded inserts are designated below: 
 >![inserts.jpg](/images/inserts.jpg)
 
 ### Pegmounts
-
-
+Pegmounts insert into the plate mounting tabs with the large rounded parts facing down. Since they are very soft, it may be easiest to pull the tips through with a pair of tweezers, or to twist from the bottom while pushing up into the tabs.
 >![side-assembly.jpg](/images/side-assembly.jpg)
 
 ### Molex Cable

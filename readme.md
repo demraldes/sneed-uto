@@ -22,7 +22,7 @@ Board sales included hardware installed, and all PCB sales came with a S1 UDB an
 
 ## Assembly
 
-> Molex Pico EZ-Mate cables do not slide in and out of their connections like JST cables. They are pressed directly down into the connection, and removed by lifting or prying. See below for further instructions.
+***Molex Pico EZ-Mate cables do not slide in and out of their connections like JST cables. They are pressed directly down into the connection, and removed by lifting or prying. See below for further instructions.***
 
 ### Threaded Inserts
 

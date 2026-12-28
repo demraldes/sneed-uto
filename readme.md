@@ -4,7 +4,7 @@ The UTO is a solder-only, multi-layout, 36-key board with a 3d printed PLA enclo
 
 The PCB supports 2u stabilizers, though the plate files in this repo do not.
 
-Board sales included hardware installed, and all PCB sales came with a S1 UDB and Molex Pico EZ-Mate cable. The PCB only supports these Molex connectors, and so always required a Molex-to-Molex cable for the daugtherboard.
+Board sales included hardware installed, and all PCB sales came with a S1 UDB and Molex Pico EZ-Mate cable. The PCB only supports this Molex connector.
 
 [PCB layout options (KLC)](https://keyboard-layout-creator.com/layout/cmvpejakf002dqw01gld344en)
 

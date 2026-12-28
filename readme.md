@@ -6,6 +6,7 @@ The PCB supports 2u stabilizers, though the plate files in this repo do not.
 
 Board sales included hardware installed, and all PCB sales came with a S1 UDB and Molex Pico EZ-Mate cable. The PCB only supports these Molex connectors, and so always required a Molex-to-Molex cable for the daugtherboard.
 
+[PCB layout options (KLC)](https://keyboard-layout-creator.com/layout/cmvpejakf002dqw01gld344en)
 
 ## BOM
 
@@ -25,7 +26,7 @@ Board sales included hardware installed, and all PCB sales came with a S1 UDB an
 
 ### Threaded Inserts
 
-Threaded inserts should be inserted as pictured below: 
+Threaded inserts are designated below: 
 >![inserts.jpg](/images/inserts.jpg)
 
 ### Pegmounts

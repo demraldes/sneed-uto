@@ -14,10 +14,10 @@ Board sales included hardware installed, and all PCB sales came with a S1 UDB an
 
 | Part | Spec | Qty | Note |
 | --- | --- | --- | --- |
-| Case top screws | M2x6 mm | 5 | *Socket-head recommended* |
-| Daughterboard screws | M3x6 mm| 2 | *Socket-head recommended* |
-| Heat-set inserts | M2x4x3.2 mm | 5 | *Case top. Be mindful of the OD of the inserts* |	
-| Heat-set inserts | M3x4x5 mm | 2 | *Daugherboard. Be mindful of the OD of the inserts* |
+| Case top screws | M2 x 6 mm | 5 | *Socket-head recommended* |
+| Daughterboard screws | M3 x 6 mm| 2 | *Socket-head recommended* |
+| Heat-set inserts | M2 x 4 x 3.2 mm | 5 | *Case top. Be mindful of the 3.2 mm OD of the inserts* |	
+| Heat-set inserts | M3 x 4 x 5 mm | 2 | *Daugherboard. Be mindful of the 5mm OD of the inserts* |
 | Case weights (optional) | 1/4 oz low profile | 5 | *16 mm × 19 mm × 3 mm; CK Auto PN# CKsafeAWW005Black01* |
 | Plate mounts | Sneakbox silicone pegmount | 4 | *Available from [Sneakbox](https://sneakbox.com/products/sneakbox-silicone-pegmount-for-mga-v3) in the US* |
 | Feet | SKUF | 4 | *Self-adhesive silicone feet. Available from keeb.io in the US* |
